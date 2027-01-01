@@ -14,3 +14,5 @@
 @media(max-width:380px){#precos .pq-cx{grid-template-columns:1fr 122px}}
 @media(prefers-reduced-motion:reduce){#faixa{transition:none}}
 @media print{@page{size:A4;margin:14mm}html.papel,html.papel body{background:#fff!important;height:auto!important;margin:0;padding:0}html.papel body>*:not(#imprime){display:none!important}html.papel #imprime{display:block;padding:0;font-size:12pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}html.papel #imprime .pq-vis{grid-template-columns:1.55fr 1fr}html.papel #imprime .pq-vis>.pq-in{height:0;min-height:100%;aspect-ratio:auto}#imprime .pq-end{font-size:9pt;padding-top:14px;overflow-wrap:anywhere;color:#544d42}#imprime .pq-fora svg text{font-size:34px}}
+
+#precos.pq-final .pq-tot:has(b:empty){display:none}#faixa[hidden]{display:none}
